@@ -6,6 +6,8 @@
 
 ![ce30_pointcloud_viewer](ce30_pointcloud_viewer_overview.png)
 
+![ce30_depthimage_viewer](ce30_depthimage_viewer_overview.png)
+
 #### 版本号
 
 - v1.0.0
