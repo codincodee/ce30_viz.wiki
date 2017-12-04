@@ -3,6 +3,7 @@
 #### 概述
 
 - ce30\_viz是可视化CE30输出数据的开发库。目前包含了点云可视化库 ce30\_pcviz、点云显示终端ce30\_pointcloud\_viewer以及深度图显示终端ce30\_depthimage\_viewer。上述组件均可在Windows与Linux两个平台下编译运行。
+- ce30\_pointcloud\_viewer与ce30\_depthimage\_viewer需要依赖北醒CE30驱动库ce30\_driver。关于ce30\_driver请参考[这里](https://github.com/codincodee/ce30_driver/wiki)。
 
 ![ce30_pointcloud_viewer](ce30_pointcloud_viewer_overview.png)
 
