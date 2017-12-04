@@ -20,7 +20,7 @@
 **ce30_pcviz**
 
 - Ubuntu 16.04 x86_64 或 Windows 7 64位
-- PCL 1.2
+- PCL 1.8
 - CMake 2.8.1
 - GCC-C++ 5.4.0 或 MSVC 2015 64位
 - C++11
