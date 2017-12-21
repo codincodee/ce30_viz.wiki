@@ -11,7 +11,7 @@
 
 #### 版本号
 
-- v1.5.0
+- v1.6.0
 - [历史版本](历史版本) 
 - [未来版本](未来版本) 
 
@@ -19,12 +19,12 @@
 
 **ce30_pcviz**
 
-- Ubuntu 16.04 x86_64 或 Windows 7 64位
+- Ubuntu 16.04 x86_64 或 Windows 10 64位
 - PCL 1.8
 - CMake 2.8.1
 - GCC-C++ 5.4.0 或 MSVC 2015 64位
 - C++11
-- ce30_driver 1.0.3
+- ce30_driver 1.0.4
 
 **ce30_depthimage_viewer**
 
